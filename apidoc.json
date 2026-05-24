@@ -1,0 +1,6 @@
+{
+    "name": "REST API",
+    "title" : "Posts REST APIS",
+    "version": "1.0.0",
+    "url": "localhost:8000/api/v1"
+}
